@@ -1,0 +1,970 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  overflow-x: hidden;
+}
+body::-webkit-scrollbar {
+  display: none;
+}
+.nav_txt {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+.nav_txt:hover {
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+}
+.main__1 {
+  background-image: url(./img.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 62.5rem;
+}
+.header {
+  display: flex;
+  padding: 1.875rem 17.8125rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  width: 7.1875rem;
+  height: 2.8125rem;
+  padding-right: 26rem;
+}
+.nav {
+  font-family: "Rubik";
+  display: flex;
+  gap: 2.5rem;
+}
+.btn__header {
+  font-family: "Rubik";
+  padding: .9375rem 2.5rem;
+  color: white;
+  background: linear-gradient(to bottom, #00b9db, #0062da);
+  border: none;
+  cursor: pointer;
+}
+.enj {
+  color: white;
+  font-size: 2.8125rem;
+  font-family: "Lato";
+  font-weight: 700;
+}
+.trans {
+  color: white;
+  font-size: 1rem;
+  font-family: "Rubik";
+}
+.container {
+  padding-left: 17.8125rem;
+  padding-top: 14.25rem;
+}
+.enjoy {
+  padding-bottom: .9375rem;
+}
+.transform {
+  padding-bottom: 1.875rem;
+}
+
+.main__2 {
+  position: relative;
+  display: flex;
+  background-color: black;
+  justify-content: center;
+}
+.stand {
+  color: white;
+  padding-top: 1.125rem;
+  font-size: 1rem;
+  font-family: "Rubik";
+  font-weight: 300;
+}
+.our {
+  color: white;
+  font-size: 2.625rem;
+  font-family: "Lato";
+  font-weight: 800;
+}
+.superior {
+  color: white;
+  background: linear-gradient(#00b9db, #0062da);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 26.875rem;
+  height: 20.75rem;
+}
+
+.express {
+  color: white;
+  background: linear-gradient(#00b9db, #0062da);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 26.875rem;
+  height: 20.75rem;
+}
+.exclusive {
+  color: white;
+  background: linear-gradient(#00b9db, #0062da);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 26.875rem;
+  height: 20.75rem;
+}
+.circl__1 {
+  position: absolute;
+  right: -4%;
+  z-index: 0;
+}
+.circl__2 {
+  position: absolute;
+  left: 11%;
+  top: 83%;
+  z-index: 0;
+}
+.our_service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.card {
+  display: flex;
+  gap: 1.875rem;
+  z-index: 1;
+}
+.icon__1 {
+  width: 2.6875rem;
+  background-color: #ffffff40;
+  padding: .8125rem;
+  border-radius: 50%;
+}
+.icon__2 {
+  width: 2.6875rem;
+  background-color: #ffffff40;
+  padding: .8125rem;
+  border-radius: 50%;
+}
+.icon__3 {
+  width: 2.6875rem;
+  background-color: #ffffff40;
+  padding: .8125rem;
+  border-radius: 50%;
+}
+
+.super {
+  font-size: 1.5rem;
+  font-family: "Lato";
+  font-weight: 500;
+  padding-bottom: .9375rem;
+}
+.sup {
+  font-size: 1.125rem;
+  font-family: "Rubik";
+  font-weight: 200;
+}
+
+.expre {
+  font-size: 1.5rem;
+  font-family: "Lato";
+  font-weight: 500;
+  padding-bottom: .9375rem;
+}
+.exp {
+  font-size: 1.125rem;
+  font-family: "Rubik";
+  font-weight: 200;
+}
+
+.exclu {
+  font-size: 1.5rem;
+  font-family: "Lato";
+  font-weight: 500;
+  padding-bottom: .9375rem;
+}
+.exc {
+  font-size: 1.125rem;
+  font-family: "Rubik";
+  font-weight: 200;
+}
+.service {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 2.5rem;
+}
+.rewq {
+  position: relative;
+}
+.cercle__main3 {
+  position: absolute;
+  right: 12%;
+  bottom: -154%;
+  z-index: 0;
+}
+.main__3 {
+  background-color: black;
+  padding: 7.5rem 17.8125rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.txt__disk {
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  padding-bottom: 2.6875rem;
+}
+.dis {
+  color: white;
+  font-size: 2.625rem;
+  font-family: "Lato";
+}
+.disk {
+  padding-right: 21rem;
+}
+.zag__txt__disk {
+  padding-right: 21rem;
+}
+.unl {
+  color: white;
+  font-size: 1rem;
+  font-family: "Rubik";
+  padding-bottom: .625rem;
+}
+.unlc {
+  color: white;
+  font-size: 1rem;
+  font-family: "Rubik";
+  padding-bottom: 1.875rem;
+}
+.img__disk {
+  position: relative;
+  width: 84.375rem;
+  z-index: 1;
+}
+.btn__car {
+  font-family: "Rubik";
+  padding: .9375rem 2.5rem;
+  color: white;
+  background: linear-gradient(to bottom, #00b9db, #0062da);
+  border: none;
+  cursor: pointer;
+  margin-top: 1.875rem;
+}
+.discaveri {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 2.5rem;
+}
+
+.main__4 {
+  background-color: black;
+  position: relative;
+}
+.vec__main__4 {
+  position: absolute;
+  left: 11%;
+  bottom: 40%;
+  z-index: 0;
+}
+.man__car {
+  width: 84.375rem;
+}
+.what__img {
+  display: flex;
+  align-items: flex-end;
+  padding-right: 7.4375rem;
+}
+.two__what__img {
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  padding-right: 1rem;
+}
+.what__txt {
+  color: white;
+}
+.what {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0rem 17.8125rem 7.5rem 17.8125rem;
+}
+.zag__txt {
+  font-size: 2.625rem;
+  font-family: "Lato";
+  padding-bottom: .9375rem;
+}
+.gl__opis__txt {
+  line-height: 2;
+  font-size: 1rem;
+  font-family: "Rubik";
+  padding-bottom: 1.875rem;
+  font-weight: 300;
+}
+.img__1 {
+  padding-bottom: .625rem;
+}
+.btn__car {
+  background-color: black;
+}
+
+.main__5 {
+  background-color: black;
+}
+.cards {
+  display: flex;
+  gap: 2.375rem;
+}
+.card__car__1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.card__car__2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 4.6875rem;
+}
+.card__car__3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.card__img__car {
+  width: 26.875rem;
+  padding-bottom: 3.8125rem;
+}
+.card__img__car__2 {
+  width: 26.875rem;
+  padding-top: 3.8125rem;
+}
+.card__zag {
+  padding-bottom: .9375rem;
+  font-size: 1.5rem;
+  font-family: "Lato";
+  color: white;
+  font-weight: bold;
+}
+.card__opis {
+  font-family: "Rubik";
+  font-size: 1rem;
+  color: white;
+  font-weight: 300;
+}
+.btn__car__card {
+  font-family: "Rubik";
+  padding: .9375rem 2.5rem;
+  color: white;
+  background: linear-gradient(to bottom, #00b9db, #0062da);
+  border: none;
+  cursor: pointer;
+}
+.gl__card__txt {
+  padding-bottom: 1.875rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.vari {
+  color: white;
+  font-size: 2.625rem;
+  font-family: "Lato";
+  font-weight: bold;
+  padding-bottom: .9375rem;
+}
+.vari__opis {
+  color: white;
+  font-size: 1rem;
+  font-family: "Rubik";
+  font-weight: 300;
+}
+.varieties {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.varie {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+.main__6 {
+  background-color: black;
+  position: relative;
+}
+.img__main__6__1 {
+  position: absolute;
+  bottom: 1%;
+  left: -3%;
+}
+.img__main__6__2 {
+  position: absolute;
+  right: -3%;
+  top: 15%;
+}
+.beni__zag {
+  color: white;
+  font-family: "Lato";
+  padding-bottom: .9375rem;
+  font-weight: bold;
+  font-size: 2.625rem;
+}
+.beni_opis {
+  color: white;
+  font-family: "Rubik";
+  font-weight: 300;
+  font-size: 1rem;
+}
+.zag__benif {
+  color: white;
+  padding-bottom: .9375rem;
+  font-family: "Lato";
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+.opis__benif {
+  color: white;
+  font-family: "Rubik";
+  font-size: 1rem;
+  font-weight: 300;
+}
+.benifits {
+  display: flex;
+  flex-direction: column;
+}
+.benifit {
+  margin-top: 2.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.benif {
+  margin-top: 7.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.card__benif {
+  background-color: #101010;
+  display: flex;
+  justify-content: center;
+  padding: 1.875rem;
+}
+.cards__benif {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding-left: 7rem;
+}
+.icon__card__benif {
+  width: 3.75rem;
+  padding-right: 1.5625rem;
+}
+.benif__img {
+  border-right: solid #00b9db .125rem;
+  border-bottom: solid #00b9db .125rem;
+}
+
+/* ------------------------------------ */
+
+.main__7 {
+  background-color: black;
+  display: flex;
+}
+
+.best {
+  padding-left: 17.8125rem;
+}
+.bests {
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 7.5rem;
+}
+
+.best__zag {
+  font-size: 2.625rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+  color: #fff;
+  font-family: "Lato";
+}
+
+.best__opis {
+  font-size: 1rem;
+  color: #cfcfcf;
+  font-family: "Rubik";
+}
+.gl__dest__opis {
+  margin-bottom: 1.875rem;
+}
+
+.btn {
+  font-family: "Rubik";
+  padding: .9375rem 2.5rem;
+  color: white;
+  background: linear-gradient(to bottom, #00b9db, #0062da);
+  border: none;
+  cursor: pointer;
+}
+.best__right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.best__right__img {
+  width: 58.125rem;
+  height: 45.25rem;
+}
+/* настроить   font-weight */
+.main__8 {
+  background-color: black;
+  padding-bottom: 7.5rem;
+  position: relative;
+}
+.img__main__8__1 {
+  position: absolute;
+  bottom: 1%;
+  left: -4.5%;
+}
+.img__main__8__2 {
+  position: absolute;
+  right: -4%;
+  top: 15%;
+}
+.zag__choos {
+  color: white;
+  font-size: 2.625rem;
+  font-family: "Lato";
+  padding-bottom: .9375rem;
+}
+.opis__choos {
+  color: white;
+  font-size: 1rem;
+  font-family: "Rubik";
+}
+.zag__choos__card {
+  color: white;
+  font-size: 1.5rem;
+  font-family: "Lato";
+  padding-bottom: .9375rem;
+}
+.opis__choos__card {
+  color: white;
+  font-size: 1rem;
+  font-family: "Rubik";
+}
+
+.img__choos {
+  padding-bottom: 1.25rem;
+}
+.choose {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 5.1875rem;
+}
+.choos {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-bottom: 2.5rem;
+}
+.cards__choos {
+  display: flex;
+  gap: 1.875rem;
+}
+.card__choos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #101010;
+  padding: 1.875rem;
+}
+
+.main__9 {
+  background-color: black;
+}
+.zag__perfect {
+  color: white;
+  font-size: 2.625rem;
+  font-family: "Lato";
+  padding-bottom: .9375rem;
+}
+.opis__perfect {
+  color: white;
+  font-size: 1rem;
+  font-family: "Rubik";
+}
+.zag__card__perfect {
+  color: white;
+  font-size: 1.875rem;
+  font-family: "Lato";
+  padding-bottom: .625rem;
+}
+.moth__price {
+  color: white;
+  font-family: "Lato";
+}
+.moth__price {
+  color: white;
+  font-family: "Lato";
+  border-bottom: solid #fff .125rem;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 1.25rem;
+  padding-right: 5rem;
+}
+.price {
+  font-size: 2rem;
+  padding-right: .625rem;
+}
+.price__txt {
+  font-size: 1rem;
+  font-family: "Rubik";
+}
+.gl__txt {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-bottom: 2.5rem;
+}
+.check__txt {
+  color: white;
+  font-family: "Rubik";
+  font-size: 1.125rem;
+}
+.card__perfect {
+  border: .125rem solid;
+  border-image-source: linear-gradient(to right, #00b9db, #13345b);
+  border-image-slice: 1;
+  padding: 3.125rem;
+}
+.check {
+  padding-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: .9375rem;
+}
+.check__img {
+  padding-right: .9375rem;
+  width: .9375rem;
+}
+.check__txt {
+  font-size: 1.125rem;
+}
+.cards__perfect {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.875rem;
+}
+.card__perfect__2 {
+  background: linear-gradient(to bottom, #00b9db, #13345b);
+  padding: 3.125rem;
+  border-image-source: linear-gradient(to right, #00b9db, #00387c);
+  border-image-slice: 1;
+  padding: 3.125rem;
+}
+.main__10 {
+  background-color: black;
+  padding-top: 7.5rem;
+  position: relative;
+}
+.img__main__10__2 {
+  position: absolute;
+  right: -4%;
+  top: 15%;
+}
+.customer__txt {
+  color: white;
+  padding-right: 39rem;
+}
+.up__customer {
+  display: flex;
+  justify-content: center;
+}
+.img__customer__1 {
+  padding-right: .8125rem;
+  width: 3.4375rem;
+}
+.img__customer__2 {
+  width: 3.4375rem;
+}
+.txt__customer__card {
+  color: white;
+  font-size: 1rem;
+  font-family: "Rubik";
+}
+.name__human {
+  color: white;
+  font-size: 1.25rem;
+  font-family: "Lato";
+}
+.state {
+  color: white;
+  font-size: 1rem;
+  font-family: "Rubik";
+}
+.zag__customer {
+  color: white;
+  font-size: 2.625rem;
+  font-family: "Lato";
+  padding-bottom: .9375rem;
+}
+
+.opis__customer {
+  color: white;
+  font-size: 1rem;
+  font-family: "Rubik";
+}
+.human__customer {
+  display: flex;
+  align-items: center;
+  padding-top: 2.1875rem;
+}
+.card__customer {
+  background-image: url(./Group\ 1000003949.svg);
+  border: solid #00b9db .0625rem;
+  padding: 2.5rem;
+  margin-top: 2.5rem;
+}
+.avatar {
+  width: 4.6875rem;
+  padding-right: .9375rem;
+}
+.down__customer {
+  display: flex;
+  justify-content: center;
+  gap: 1.875rem;
+}
+.main__11 {
+  background-color: black;
+  position: relative;
+}
+.img__main__11__1 {
+  position: absolute;
+  left: -5%;
+  top: 24%;
+}
+.latest {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  padding-top: 7.5rem;
+}
+.txt__latest {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 2.5rem;
+}
+.info__latest {
+  display: flex;
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+.zag__latest {
+  padding-bottom: .9375rem;
+  font-size: 2.625rem;
+  font-family: "Lato";
+}
+.info__1 {
+  display: flex;
+  border-right: solid #fff .125rem;
+  padding-right: .9375rem;
+  margin-right: .9375rem;
+}
+.calen {
+  font-size: 1rem;
+  font-family: "Rubik";
+  padding-left: .625rem;
+}
+.info__2 {
+  display: flex;
+}
+.zag__card__latest {
+  font-size: 1.25rem;
+  font-family: "Lato";
+  padding-bottom: .625rem;
+}
+.opis__latest {
+  font-size: 1.25rem;
+  font-family: "Rubik";
+  padding-bottom: 1rem;
+}
+.opis__card__latest {
+  font-size: 1rem;
+  font-family: "Rubik";
+}
+.opis__card__latest span {
+  color: #00b9db;
+}
+.cards__latest {
+  display: flex;
+  gap: 1.875rem;
+}
+.main__12 {
+  background-color: #000;
+  padding-top: 7.5rem;
+  position: relative;
+}
+.img__main__12__1 {
+  position: absolute;
+  right: -5.5%;
+  top: 50%;
+}
+.subscribe {
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 7.0625rem 23.375rem 7rem 22.625rem;
+  background-image: url(./Group\ 1000003950.svg);
+}
+.zag__subscribe {
+  color: white;
+  font-size: 2.625rem;
+  font-family: "Rubik";
+  padding-bottom: .9375rem;
+}
+.opis__subscribe {
+  color: white;
+  font-size: 1rem;
+  font-family: "Lato";
+}
+.btn__input {
+  font-family: "Rubik";
+  padding: .9375rem 2.5rem;
+  color: white;
+  background: linear-gradient(to bottom, #00b9db, #0062da);
+  border: none;
+  cursor: pointer;
+}
+.input__sub {
+  display: flex;
+  padding-top: 7rem;
+}
+.input__input {
+  width: 22.75rem;
+}
+.main__13 {
+  background-color: black;
+  padding-top: 7.5rem;
+  padding-bottom: 7.5rem;
+}
+.icons__car {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6.9375rem;
+}
+.footer {
+  background-color: #061a33;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.gl__block {
+  padding-top: 5rem;
+  color: white;
+  display: flex;
+  gap: 11.875rem;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 5.8125rem;
+  border-bottom: solid #ffffff29 .125rem;
+}
+.card__bc {
+  display: flex;
+  font-size: 1rem;
+  font-family: "Rubik";
+  font-weight: 400;
+}
+.logo__footer {
+  padding-bottom: 1.875rem;
+}
+.icons__block {
+  padding-top: 1.5625rem;
+  display: flex;
+  gap: .625rem;
+}
+.nav__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  font-size: 1rem;
+  font-family: "Rubik";
+  font-weight: 200;
+}
+.am__pm {
+  padding-bottom: 1.25rem;
+  font-size: 1rem;
+  font-family: "Rubik";
+  font-weight: 200;
+}
+.sunday {
+  font-size: 1rem;
+  font-family: "Rubik";
+  font-weight: 600;
+}
+.monday {
+  font-size: 1rem;
+  font-family: "Rubik";
+  font-weight: 400;
+}
+.card__txt {
+  padding-left: .75rem;
+  font-size: 1rem;
+  font-family: "Rubik";
+  font-weight: 400;
+}
+.four_block {
+  display: flex;
+  flex-direction: column;
+  gap: 1.875rem;
+}
+.zag__two__bc {
+  padding-bottom: 1.875rem;
+  font-size: 1.25rem;
+  font-family: "Lato";
+}
+.zag__three__bc {
+  padding-bottom: 1.875rem;
+  font-size: 1.25rem;
+  font-family: "Lato";
+  font-weight: 400;
+}
+.down__txt__footer {
+  color: white;
+  padding: 1.25rem;
+}
+.bl__one__txt {
+  font-size: 1rem;
+  font-family: "Rubik";
+  font-family: 700;
+  padding-bottom: .9375rem;
+}
